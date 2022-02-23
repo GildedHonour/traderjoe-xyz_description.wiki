@@ -16,7 +16,7 @@
 ```js
 // TODO may not be accurate
 // taken from -- ./tasks/index.js > task("router:add-liquidity", "Router add liquidity")
-function createLP(
+function addLiquidity(
   tokenA,
   tokenB,
   tokenADesired,
