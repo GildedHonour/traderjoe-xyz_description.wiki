@@ -1,3 +1,15 @@
+#### General
+```js
+  function approveERC20Token(token, spender, deadline) {
+    const ethers = getNamedSigner()
+    const erc20 = await ethers.getContractFactory("UniswapV2ERC20");
+    const slp = erc20.attach(token);
+    await (
+      await slp.connect(await getNamedSigner("dev")).approve(spender, deadline);
+    ).wait();
+  }
+```
+
 #### Liquidity pools (LP)
 
 ```js
@@ -15,8 +27,8 @@
       deadline,
   ) {
     const router = await ethers.getContract("UniswapV2Router");
-    await run("erc20:approve", { token: tokenA, spender: router.address });
-    await run("erc20:approve", { token: tokenB, spender: router.address });
+    await approveERC20Token(tokenA, router.address);
+    await approveERC20Token(tokenB, router.address);
     await (
       await router
         .connect(await getNamedSigner("dev"))
