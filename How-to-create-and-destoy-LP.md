@@ -48,8 +48,6 @@ function addLiquidity(
 
 
 #### Depositing assets into a LP
+```js
 
-#### Yielding and Farming
-
-
-#### Doing swaps
+```
