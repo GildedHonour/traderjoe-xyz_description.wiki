@@ -20,7 +20,7 @@ To create a LP, the steps are:
 3) create a LP of those tokens -- `.addLiquidity()`
 
 
-create a new LP
+**create a new LP**
 ```js
 // TODO due to lack of documentation, this may not be accurate
 // it has to be tested
@@ -56,7 +56,7 @@ function createLP(
 ```
 
 
-Destroy an existing LP
+**destroy an existing LP**
 
 ```js
 
