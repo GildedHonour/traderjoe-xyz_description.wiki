@@ -13,9 +13,18 @@
 
 #### Liquidity pools (LP)
 
+
+
 ```js
-// TODO may not be accurate
-// 
+// TODO due to lack of documentation, this may not be accurate
+// it has to be tested
+//
+// to create a LP, the steps are:
+// 1) choose 2 tokens to create a LP of
+// 2) approve those 2 tokens --  `.approve()` 
+// 3) create a LP of those tokens -- `.addLiquidity()`
+
+
 function createLP(
   tokenA,
   tokenB,
