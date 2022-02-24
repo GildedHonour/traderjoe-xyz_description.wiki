@@ -23,7 +23,7 @@ To create a LP, the steps are:
 **create a new LP**
 ```js
 
-// TODO due to lack of documentation, this may not be accurate
+// TODO due to lack of documentation and examples, this may not be accurate
 // it has to be tested
 
 function createLP(
