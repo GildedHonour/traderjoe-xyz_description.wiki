@@ -50,4 +50,19 @@ function addLiquidity(
 #### Depositing assets into a LP
 ```js
 
+  //used analogous to addLiquidity(...)
+  //......
+     await router
+        .connect(await getNamedSigner("dev"))
+        .removeLiquidity(
+          tokenA,
+          tokenB,
+          amount,
+          0,
+          0,
+          to,
+          deadline
+        )
+
+
 ```
