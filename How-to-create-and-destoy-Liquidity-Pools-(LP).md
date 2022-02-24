@@ -16,12 +16,13 @@
 
 To create a LP, the steps are:
 1) choose 2 tokens to create a LP of
-2) approve those 2 tokens --  `.approve()` 
-3) create a LP of those tokens -- `.addLiquidity()`
+2) approve those 2 tokens `tokenA.approve(...)` 
+3) create a LP of those tokens by adding liquidity of the 2 token; `router02.addLiquidity(...)`
 
 
 **create a new LP**
 ```js
+
 // TODO due to lack of documentation, this may not be accurate
 // it has to be tested
 
